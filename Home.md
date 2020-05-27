@@ -17,8 +17,10 @@ _For readers_: Quality reading material. Incentivization in the mode of rewards/
 1. Subscription Model: For readers who want limited access to the material for a definite time period
 2. Buy/Sell Model: For readers who would like to add the book/publication to their reading library
 3. Incentivization: This can be a bit tricky and has to be deliberated cautiously.
-         ● Reading: Reader rewards to be deliberated with Proof of Reading protocol development to avoid paying out unnecessarily
-         ● Sharing: Any sharing by readers that results in enhanced revenue, the respective readers will be rewarded with a portion of the revenue generated
+         
+● Reading: Reader rewards to be deliberated with Proof of Reading protocol development to avoid paying out unnecessarily
+         
+● Sharing: Any sharing by readers that results in enhanced revenue, the respective readers will be rewarded with a portion of the revenue generated
 
 With the dual mode business model, we envision to cover a bigger market size.
 StellarReads will have a pay as you use business model. We will be charging a commission 2-5% from the sales on the platform apart from a nominal membership fee for platform quality maintenance.
